@@ -1,26 +1,113 @@
-# Secrets — NEVER commit
-secrets/
-*.key
-*.pem
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
 
-# Environment files
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Production
+out/
+.next/
+
+# Environment & Secrets
 .env
 .env.local
+.env.development.local
+.env.test.local
 .env.production
-
-# Data volumes
-data/
-logs/
+.env.production.local
+*.local
+*_SECRET*
+*_KEY*
+secrets/
 
 # Docker
 docker-compose.override.yml
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.venv/
-
-# OS
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
+
+# Runtime State (NEVER commit user data)
+# These directories contain local runtime state and must remain private
+/storage/
+/data/
+/models/
+/logs/
+/wallet/
+/agents/*/data/
+/agents/*/storage/
+/agents/*/models/
+/agents/*/logs/
+
+# Database & Local Storage
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlcipher
+
+# Models & Binaries
+ffmpeg-8.0.1/
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Logs
+*.log
+*.log.*
+
+# Wallet & Private Keys
+*.key
+*.pem
+*.p12
+
+# Audio Files (temporary)
+*.wav
+*.mp3
+*.flac
+/audio/
+/recordings/
+
+# Local Dev Files
+temp/
+tmp/
+*.pid
+*.seed
+*.tgz
+.cache/
+files/
+
+# Development Notes (keep these local)
+DEMO_READY.md
+DEPLOYMENT_STATUS.md
+ISSUE_RESOLVED.md
+LAUNCH_SUCCESS.md
+LIVE_AGENT_WORKAROUND.md
+README_VERIFICATION.md
